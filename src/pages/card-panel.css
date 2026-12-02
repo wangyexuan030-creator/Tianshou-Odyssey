@@ -1,0 +1,8 @@
+.travel-cards{width:min(560px,92vw);max-height:80vh;overflow:auto;box-sizing:border-box;padding:20px 24px;color:#422c1d;background:#fff3d8;border:2px solid #aa8751;border-radius:12px;box-shadow:0 12px 48px #29180966}
+.travel-cards::backdrop{background:#24180977}
+.travel-cards h2,.travel-cards h3,.travel-cards p{margin:0 0 .55em}
+.travel-cards h3{margin-top:.7em}
+.travel-cards section{padding:10px 0;border-top:1px solid #bea577}
+.travel-cards small{display:block;color:#695943}
+.travel-cards button{font:inherit;margin:4px;padding:5px 12px;border:1px solid #966b42;border-radius:5px;background:#fff8e6;color:#63311f;cursor:pointer}
+.travel-cards button:focus-visible{outline:2px solid #943b29;outline-offset:1px}

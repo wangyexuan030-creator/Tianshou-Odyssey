@@ -1,0 +1,80 @@
+.travel-stage .travel-content { position: relative; height: 610px; }
+.travel-paper { position: relative; border: 4px double #b98945; border-radius: 15px; background: #fff0d4e8; box-shadow: inset 0 0 18px #bf8d3f26, 0 4px 9px #72482022; }
+.travel-panel-title { position: absolute; top: -25px; left: 18px; height: 46px; min-width: 175px; margin: 0; padding: 6px 24px; color: #fff1c8; font-size: 25px; font-weight: 600; text-align: center; isolation: isolate; }
+.travel-panel-title > svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.travel-message { position: absolute; bottom: 1px; left: 180px; right: 180px; margin: 0; text-align: center; color: #8d3022; font-size: 17px; z-index: 4; }
+.inventory-stage .travel-content { display: flex; padding: 13px 22px 25px; gap: 18px; }
+.inventory-navigation { width: 178px; padding-top: 40px; display: flex; flex-direction: column; gap: 35px; flex-shrink: 0; background: linear-gradient(90deg, #86532b77, #bf8c4c22); border-radius: 12px; }
+.inventory-navigation .cards-art-button { width: 178px; min-height: 65px; font-size: 27px; }
+.inventory-main { flex: 1; min-width: 0; padding: 42px 25px 20px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); grid-template-rows: 165px 1fr; gap: 36px 22px; }
+.inventory-status { display: flex; gap: 10px; padding: 0; border: 0; box-shadow: none; background: transparent; }
+.inventory-status .travel-panel-title { left: 0; }
+.inventory-stat { flex: 1; text-align: center; padding: 15px 5px 8px; border: 3px double #c49a63; border-radius: 10px; background: #fff4dc; }
+.inventory-stat h3 { margin: 0 0 9px; font-size: 23px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+.inventory-stat h3 img { width: 32px; height: 32px; object-fit: contain; }
+.inventory-stat strong { display: block; font-size: 33px; font-weight: 500; }
+.inventory-stat meter { width: 90%; height: 17px; accent-color: #9c3425; }
+.inventory-hand { grid-column: 1; padding: 24px 12px 10px; }
+.inventory-card-fan { display: flex; justify-content: center; align-items: center; height: 220px; padding-top: 15px; }
+.inventory-card-fan .painted-card { width: 132px; margin: 0 -18px; transform: translateY(var(--fan-offset)) rotate(var(--fan-angle)); transform-origin: 50% 100%; }
+.inventory-card-fan .painted-card-title { font-size: 14px; }
+.inventory-card-fan .painted-card-type { font-size: 10px; }
+.inventory-card-fan .painted-card-type > svg { width: 13px; height: 13px; }
+.inventory-card-fan .painted-card:hover, .inventory-card-fan .painted-card:focus-visible { z-index: 5; transform: translateY(-13px); filter: drop-shadow(0 0 7px #f4c04b); }
+.inventory-hand-note { margin: 12px 0 0; text-align: center; font-size: 20px; }
+.inventory-effects { grid-column: 2; grid-row: 1 / 3; padding: 27px 12px 15px; overflow-y: auto; }
+.inventory-effects > .travel-panel-title { position: sticky; top: 0; margin-top: -26px; display: block; z-index: 2; }
+.inventory-empty { margin-top: 30px; text-align: center; color: #89704d; }
+.inventory-effect { display: grid; grid-template-columns: 55px 1fr; gap: 0 10px; padding: 15px 0; border-bottom: 1px solid #d5b684; }
+.inventory-effect .painted-card { grid-row: 1 / 3; width: 52px; height: 78px; overflow: hidden; }
+.inventory-effect .painted-card-title, .inventory-effect .painted-card-type { visibility: hidden; }
+.inventory-effect p { font-size: 19px; margin: 5px 0 0; }
+.inventory-effect small { font-size: 16px; text-align: right; }
+.inventory-records { grid-column: 1 / 3; grid-row: 1 / 3; padding: 25px; overflow: auto; }
+.inventory-records h3 { color: #913323; margin: 7px 0; }
+.inventory-records p { margin: 5px 0 15px; font-size: 22px; }
+.inventory-records ol { line-height: 1.8; font-size: 19px; }
+.replacement-dialog.travel-cards { position: fixed; inset: 0; width: 100vw; max-width: none; height: 100dvh; max-height: none; padding: 0; border: 0; border-radius: 0; margin: 0; background: #281c12; overflow: hidden; }
+.replacement-paper { margin: 8px 105px 0; padding: 12px 30px 16px; height: 573px; }
+.replacement-incoming { display: flex; gap: 38px; height: 221px; align-items: center; padding: 0 45px; }
+.replacement-incoming > .painted-card { width: 137px; height: 205px; flex-shrink: 0; margin: 0; }
+.replacement-ribbon { position: absolute; left: 22px; top: 35px; padding: 12px 7px; color: #fff0c7; background: #922f20; border: 3px double #d7ad60; writing-mode: vertical-rl; font-size: 23px; }
+.replacement-copy { flex: 1; font-size: 24px; }
+.replacement-copy h2 { margin: 0; font-size: 26px; }
+.replacement-copy > p { margin: 10px 0; }
+.replacement-copy h3 { font-size: 24px; color: #963323; margin: 10px 0 0; }
+.replacement-heading { margin: 6px 0 12px; text-align: center; font-size: 25px; color: #8f3022; border-top: 2px solid #b98f54; padding-top: 8px; }
+.replacement-row { display: flex; justify-content: center; gap: 30px; height: 225px; overflow-x: auto; }
+.replacement-option .painted-card { width: 123px; height: 184px; margin: 0; padding: 0; }
+.replacement-option .painted-card-title, .replacement-incoming .painted-card-title { font-size: 14px; }
+.replacement-option .painted-card-type, .replacement-incoming .painted-card-type { font-size: 10px; }
+.replacement-mark { display: block; width: 28px; height: 28px; margin: 7px auto; font-size: 25px; line-height: 28px; color: #996b33; }
+.replacement-mark.is-checked { color: #fff5cc; background: #a53423; border: 2px solid #e8bb64; border-radius: 50%; text-align: center; font-size: 21px; }
+.replacement-actions { display: flex; justify-content: center; gap: 70px; }
+.replacement-dialog .painted-card .painted-card-type > svg { width: 13px; height: 13px; }
+.broadcast-stage .cards-page-title { left: 360px; width: 480px; }
+.broadcast-stage .travel-content { display: grid; grid-template-columns: 560px 1fr; grid-template-rows: 218px 300px; gap: 34px 30px; padding: 7px 45px 20px; }
+.broadcast-scene { position: relative; overflow: hidden; border-radius: 12px; }
+.broadcast-scenery { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .8; }
+.broadcast-post { position: absolute; left: -12px; bottom: -5px; width: 205px; height: 235px; }
+.broadcast-villager { position: absolute; left: 125px; bottom: -25px; width: 195px; height: 195px; }
+.broadcast-speech { position: absolute; top: 12px; left: 285px; right: 8px; padding: 14px 12px; border: 2px solid #977039; border-radius: 45% 45% 40% 40%; background: #fff1d2f2; font-size: 20px; line-height: 1.45; white-space: pre-line; text-align: center; }
+.broadcast-speech::after { content: ''; position: absolute; bottom: -10px; left: 20px; width: 20px; height: 20px; transform: skewY(-35deg); border-left: 2px solid #977039; background: #fff1d2; }
+.broadcast-news { padding: 25px 20px 10px; }
+.broadcast-news p { padding: 9px 5px; margin: 0; font-size: 19px; border-bottom: 1px solid #d9b786; }
+.broadcast-resource { position: absolute; top: -22px; right: 48px; margin: 0; color: #714825; font-size: 18px; }
+.broadcast-draw, .broadcast-possible { text-align: center; padding: 25px 15px 10px; }
+.broadcast-card-row { display: flex; justify-content: center; gap: 22px; height: 190px; padding-top: 8px; }
+.broadcast-card-back, .broadcast-card-row .painted-card { display: block; width: 109px; height: 164px; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: 8px; }
+.broadcast-card-back.is-selected { outline: 3px solid #ffdf64; outline-offset: 3px; filter: drop-shadow(0 0 7px #de9d19); }
+.broadcast-draw > .cards-art-button { min-width: 155px; width: auto; font-size: 22px; }
+.broadcast-possibilities { display: flex; justify-content: center; gap: 13px; padding: 10px 0; }
+.broadcast-possibilities .painted-card { width: 101px; height: 152px; }
+.broadcast-possibilities .painted-card-title { font-size: 11px; }
+.broadcast-possible > p { font-size: 17px; text-align: left; line-height: 1.6; margin-top: 12px; }
+.broadcast-received { display: flex; gap: 20px; height: 186px; align-items: center; text-align: left; }
+.broadcast-received .painted-card { width: 110px; height: 165px; }
+.broadcast-received p { font-size: 21px; flex: 1; }
+.broadcast-replacement { position: fixed; inset: 0; z-index: 100; }
+.broadcast-replacement[hidden] { display: none; }
+.pending-card-resume { position: fixed; right: 25px; bottom: 20px; z-index: 100; border: 3px double #dfb55d; padding: 10px 24px; color: #fff3cc; background: #9b3525; border-radius: 9px; cursor: pointer; }

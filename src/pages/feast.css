@@ -1,0 +1,44 @@
+.feast-stage .cards-page-title{left:335px;width:610px}
+.feast-stage .cards-page-title h1{font-size:30px;white-space:nowrap;letter-spacing:2px}
+.feast-stage .travel-content{padding:10px 38px 28px}
+.feast-resources{position:absolute;top:-19px;right:43px;margin:0;font-size:17px;color:#75462a}
+.feast-paper{height:568px;min-height:0;padding:20px;display:grid;grid-template-rows:minmax(0,1fr) 60px;gap:12px;overflow:hidden}
+.feast-body{display:grid;gap:24px;min-height:0;min-width:0;grid-template-rows:minmax(0,1fr)}
+.feast-body.is-entry{grid-template-columns:490px minmax(0,1fr)}
+.feast-body.is-result{grid-template-columns:320px 330px minmax(0,1fr)}
+.feast-entry-left{display:grid;grid-template-rows:minmax(0,1fr) 155px;gap:14px;min-height:0;min-width:0}
+.feast-art{display:block;width:100%;height:100%;overflow:hidden}
+.feast-scene{position:relative;min-height:0;min-width:0;border:3px double #bd9257;border-radius:12px;background:#f7e8ce;overflow:hidden}
+.feast-scene>.feast-art{position:absolute;inset:0}
+.feast-food{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px;align-items:center;min-height:0;border:2px solid #d5b17a;border-radius:10px;padding:5px 12px;background:#fff0d4}
+.feast-food>.feast-art{height:140px}
+.feast-food h3{margin:0 0 6px;color:#8f3523;font-size:22px}
+.feast-food p{margin:0;font-size:16px;line-height:1.6}
+.feast-scroll{min-height:0;min-width:0;overflow-y:auto;scrollbar-gutter:stable;scrollbar-color:#b58d50 #f5e4c4;padding-right:7px}
+.feast-heading{font-size:21px;color:#fff0ca;background:linear-gradient(90deg,#8c2c20,#ab4027,#8c2c20);border:3px double #e3b354;border-radius:45% 12px 45% 12px;width:fit-content;padding:3px 22px;margin:0 0 10px}
+.feast-intro{font-size:18px;line-height:1.75;white-space:pre-line;margin:8px 0 17px}
+.feast-seats{font-size:18px;background:#f6dfb4;border:2px double #c49a63;border-radius:7px;padding:9px;margin:9px 0}
+.feast-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.feast-option{border:3px double #c49a63;border-radius:10px;padding:12px 9px;background:#fff2d6;color:#4f331c;cursor:pointer;min-width:0;font:inherit}
+.feast-option.is-selected{border-color:#a23922;box-shadow:0 0 0 2px #e6b246;background:#ffe5a7}
+.feast-option strong{font-size:21px;color:#853222}
+.feast-option p{font-size:19px;line-height:1.8;white-space:pre-line;margin:10px 0}
+.feast-option small{font-size:15px;line-height:1.6;display:block}
+.feast-note{font-size:15px;color:#866740;line-height:1.7;display:block}
+.feast-warning{font-size:18px;color:#a23822;line-height:1.7}
+.feast-summary{font-size:26px;color:#953422;margin:20px 0}
+.feast-buff-copy{font-size:19px;line-height:1.8;white-space:pre-line;color:#644022;margin:12px 0 20px}
+.feast-actions{display:flex;align-items:center;justify-content:center;gap:22px;min-height:0;height:60px;border-top:1px solid #d4ae73;padding-top:8px;background:#fff0d4}
+.feast-actions .cards-art-button{width:max-content;min-width:228px;max-width:100%;flex:0 0 auto;font-size:20px;line-height:1.2;min-height:50px;max-height:52px;white-space:nowrap;padding:8px 48px}
+.feast-result-scene{display:grid;grid-template-rows:minmax(0,1fr) 120px;gap:12px;min-height:0;min-width:0}
+.feast-result-food{display:flex;align-items:center;gap:12px;min-height:0}
+.feast-result-food>.feast-art{width:140px;height:120px;flex-shrink:0}
+.feast-result-food h3{font-size:24px;color:#8e3422}
+.feast-reward-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;border:3px double #cb9a57;border-radius:9px;background:#ffedc9;padding:14px 12px;margin:14px 0}
+.feast-reward-row>span{font-size:23px}
+.feast-reward-row>strong{font-size:38px;color:#ad3525}
+.feast-reward-row>small{grid-column:1 / 3;font-size:15px;line-height:1.6;color:#876640}
+.feast-die{border:2px solid #c49a63;border-radius:8px;padding:9px;font-size:18px;color:#8c3926}
+.feast-totals>.cards-art-button{font-size:18px;display:flex;margin:8px auto;min-height:42px;width:95%}
+.feast-history-nav{display:flex;gap:7px;flex-wrap:wrap}
+.feast-history-nav button{font:inherit;font-size:15px;color:#774725;background:#ffe7bb;border:1px solid #bb8b4e;border-radius:6px;padding:5px 8px}

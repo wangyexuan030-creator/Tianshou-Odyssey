@@ -1,0 +1,12 @@
+.dice-dialog.dice-dialog-compact{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(900px,92vw,135dvh);height:auto;aspect-ratio:3/2;max-width:92vw;max-height:90dvh;padding:0;overflow:hidden;border:3px solid #bd9049;border-radius:24px;background:#f6dfb4 url('/assets/images/maps/底图.webp') center/100% 100% no-repeat;container-type:inline-size;box-shadow:0 16px 60px #26170b88,inset 0 0 0 3px #fbe6ad}
+.dice-dialog-compact h2{position:absolute;top:5%;left:25%;width:50%;height:16%;max-width:none;box-sizing:border-box;display:grid;place-items:center;margin:0;padding:0;background:transparent url('/assets/images/maps/掷骰前进底图.webp') center/104% 200% no-repeat;color:#fff0c7;font-size:5.5cqw;font-weight:500;letter-spacing:.08em;line-height:1}
+.dice-dialog-compact .dice-dialog-close{position:absolute;z-index:2;right:2.5%;top:3%;width:6%;height:9%;padding:0;border:0;background:transparent url('/assets/images/maps/人物底图.webp') center/110% 120% no-repeat;color:#8f4b24;font-size:5cqw;line-height:1;cursor:pointer}
+.dice-dialog-compact .dice-dialog-stage{position:absolute;left:25%;top:26%;width:50%;height:34%;display:grid;place-items:center;margin:0;padding:0}
+.dice-dialog-compact .dice-perspective{transform:scale(var(--dice-scale,1));transform-origin:center}
+.dice-dialog-compact[data-state=idle] .dice-lift{animation:dice-idle-float 2.8s ease-in-out infinite}
+.dice-dialog-compact .dice-result{position:absolute;left:30%;top:64%;width:40%;height:11%;display:flex;align-items:center;justify-content:center;gap:.3em;margin:0;padding:0;background:url('/assets/images/maps/文字底图.webp') center/128% 155% no-repeat;font-size:3.5cqw;line-height:1;white-space:nowrap}
+.dice-dialog-compact .dice-result strong{font-size:5cqw;font-weight:700;color:#a22b1c}
+.dice-dialog-compact .dice-again{position:absolute;left:32%;top:80%;width:36%;height:12%;padding:0;border:0;border-radius:0;background:transparent url('/assets/images/maps/掷骰前进底图.webp') center/104% 200% no-repeat;color:#fff0c7;font:inherit;font-size:4cqw;line-height:1;letter-spacing:.12em;cursor:pointer;white-space:nowrap}
+.dice-dialog-compact .dice-again:disabled{opacity:.65;cursor:default}.dice-dialog-compact button:focus-visible{outline:2px solid #9c3422;outline-offset:3px}.dice-dialog-compact .dice-again:not(:disabled):hover{filter:brightness(1.1)}
+@keyframes dice-idle-float{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@media(prefers-reduced-motion:reduce){.dice-dialog-compact[data-state=idle] .dice-lift{animation:none}}

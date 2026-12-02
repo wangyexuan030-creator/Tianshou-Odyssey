@@ -1,0 +1,68 @@
+.sacred-stage .cards-page-title{left:340px;width:600px}
+.sacred-stage .cards-page-title h1{font-size:35px;white-space:nowrap}
+.sacred-stage .travel-content{padding:10px 65px 27px}
+.sacred-paper{height:570px;min-height:0;display:grid;grid-template-columns:490px minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:26px;padding:20px;overflow:hidden}
+.sacred-left{min-width:0;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) 113px;gap:20px}
+.sacred-art{display:block;width:100%;height:100%;overflow:hidden}
+.sacred-scene{position:relative;min-width:0;min-height:0;overflow:hidden;border:3px double #c49a63;border-radius:12px;background:#f8e9ca}
+.sacred-scene>.sacred-art{position:absolute;inset:0;width:100%;height:100%}
+.sacred-reward{display:flex;align-items:center;justify-content:center;gap:15px;padding:20px 10px 7px}
+.sacred-section-heading{font-size:21px;color:#fff0c8;background:linear-gradient(90deg,#8d2d1f,#ae3e24,#8d2d1f);border:3px double #e3b354;box-shadow:0 2px 3px #79431d33;border-radius:45% 12px 45% 12px;width:fit-content;min-width:145px;text-align:center;padding:3px 17px;margin:0 0 10px}
+.sacred-reward>.sacred-section-heading{position:absolute;top:-16px;left:8px;font-size:18px}
+.sacred-reward>strong{font-size:28px;color:#8f2f1e}
+.sacred-reward>p{font-size:19px;white-space:pre-line;line-height:1.55;margin:0}
+.sacred-mark{position:relative;display:inline-block;width:75px;height:75px;flex-shrink:0;filter:grayscale(1);opacity:.45}
+.sacred-mark.is-collected{filter:none;opacity:1}
+.sacred-mark>b{position:absolute;left:15%;right:15%;top:13%;font-size:34px;text-align:center;font-weight:600;color:#ffe5a0;text-shadow:1px 2px #782418}
+.sacred-right{min-height:0;min-width:0;display:grid;grid-template-rows:minmax(0,1fr) 58px;gap:10px;overflow:hidden}
+.sacred-scroll{position:relative;min-height:0;min-width:0;overflow-y:auto;scrollbar-gutter:stable;scrollbar-color:#bb9258 #f4e3bf;padding:0 7px 8px 0}
+.sacred-intro{font-size:18px;line-height:1.7;margin:5px 0 16px}
+.sacred-prompt{font-size:20px;line-height:1.6;margin:8px 0}
+.sacred-clock{text-align:right;font-size:18px;color:#6b5630;margin:0 0 6px}
+.sacred-clock.is-urgent{color:#aa3024;font-weight:700}
+.sacred-options{display:grid;gap:9px;margin:12px 0}
+.sacred-option{position:relative;border:3px double #bf9254;border-radius:9px;background:#fff0d4;color:#3c2718;cursor:pointer;padding:7px;min-width:0;font:inherit;transition:box-shadow .15s,background .15s}
+.sacred-option.is-selected{border-color:#a03620;background:#ffe5a9;box-shadow:0 0 0 2px #e8ad3d,inset 0 0 14px #f4bb4744}
+.sacred-option:focus-visible{outline:3px solid #b94124;outline-offset:3px}
+.sacred-option>span{display:block;font-size:18px}
+.sacred-option>small{font-size:14px;color:#94442a;display:block;margin-top:3px}
+.sacred-options-single .sacred-option{min-height:45px;text-align:left;padding-left:17px}
+.sacred-options-multiple{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sacred-options-multiple .sacred-art{height:94px}
+.sacred-node-S04{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sacred-node-S04 .sacred-art{height:92px}
+.sacred-options-find{position:relative;grid-template-columns:repeat(3,62px);justify-content:center;padding:23px 60px;isolation:isolate;min-height:240px}
+.sacred-options-find>.sacred-art{position:absolute;inset:0;z-index:-1}
+.sacred-options-find .sacred-option{font-size:34px;border:1px solid #9c8258;background:#ebdfc699;min-height:54px}
+.sacred-options-find .sacred-option>span{font-size:30px}
+.sacred-options-find .sacred-option.is-selected{background:#ffdf91;border-color:#a03922}
+.sacred-options-order{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sacred-options-order .sacred-art{height:87px}
+.sacred-options-order .sacred-option>span{font-size:15px}
+.sacred-order-number{position:absolute;top:3px;right:3px;border-radius:50%;background:#a53420;color:#fff0c8;width:25px;height:25px;font-size:18px}
+.sacred-order-copy{font-size:17px;color:#86361f;line-height:1.6;margin:8px 0}
+.sacred-reset{border:0;background:transparent;color:#963c24;text-decoration:underline;font:inherit;cursor:pointer;font-size:16px}
+.sacred-tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.sacred-tools button{border:1px solid #b98945;border-radius:5px;background:#fff3dc;color:#704325;font:inherit;font-size:14px;padding:5px 8px;cursor:pointer}
+.sacred-tools button:disabled{opacity:.45;cursor:default}
+.sacred-tools p{width:100%;font-size:16px;line-height:1.6;color:#80582e;margin:3px 0}
+.sacred-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;min-width:0;height:58px;min-height:0;padding:3px 0;background:#fff0d4}
+.sacred-actions .cards-art-button{font-size:20px;min-width:150px;min-height:50px;max-height:52px;white-space:nowrap}
+.sacred-actions .is-primary{flex:1}
+.sacred-result{font-size:24px;color:#983b25;line-height:1.6;margin:14px 0}
+.sacred-explanation{font-size:19px;line-height:1.8;margin:14px 0}
+.sacred-result-reward{color:#9e3320;font-size:22px;font-weight:600}
+.sacred-caption{font-size:14px;color:#886e4c;line-height:1.7}
+.sacred-record{margin-top:20px;border-top:1px solid #d5b17a;padding-top:12px}
+.sacred-record-row{display:flex;gap:4px;justify-content:space-between}
+.sacred-record-item{border:0;background:transparent;color:#4f351f;font:inherit;cursor:pointer;padding:0;min-width:0}
+.sacred-record-item .sacred-mark{width:65px;height:65px}
+.sacred-record-item .sacred-mark>b{font-size:29px}
+.sacred-record-item>span:not(.sacred-mark),.sacred-record-item>small{display:block;font-size:14px}
+.sacred-record-item>small{color:#9b6b39;font-size:12px}
+.sacred-complete{display:flex;align-items:center;gap:15px;margin-top:12px}
+.sacred-complete>.sacred-art{width:90px;height:90px;flex-shrink:0}
+.sacred-complete>p{white-space:pre-line;font-size:17px;line-height:1.7}
+.sacred-catalog-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.sacred-catalog-nav>button{border:1px solid #b98945;border-radius:6px;background:#ffedc8;color:#714725;font:inherit;font-size:16px;padding:6px 12px;cursor:pointer}
+.sacred-catalog-nav>button.is-current{background:#9e3825;color:#ffefcd}

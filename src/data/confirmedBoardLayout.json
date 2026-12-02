@@ -1,0 +1,538 @@
+{
+  "schema": "tianshou-board-positions-v2",
+  "exportedAt": "2026-11-30T09:34:12.834Z",
+  "canvas": {
+    "width": 1448,
+    "height": 1086,
+    "background": "./assets/images/maps/水墨云 mist中的中式神道园林.webp"
+  },
+  "nodes": [
+    {
+      "id": "M01",
+      "x": 49.033149171270715,
+      "y": 81.03130755064457,
+      "name": "大红门",
+      "type": "start",
+      "scale": 1.2
+    },
+    {
+      "id": "M02",
+      "x": 62.865306348320864,
+      "y": 74.43341643071926,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M03",
+      "x": 69.89500615700597,
+      "y": 69.00200786360871,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M04",
+      "x": 82.39173800974855,
+      "y": 66.26724666611655,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M05",
+      "x": 86.99322479131055,
+      "y": 59.9343622164854,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M06",
+      "x": 92.45939452559458,
+      "y": 49.52985361347418,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M07",
+      "x": 86.99109558235175,
+      "y": 40.67030980507672,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M08",
+      "x": 74.95726048214071,
+      "y": 32.944241593910085,
+      "name": "德陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M09",
+      "x": 78.77328232492448,
+      "y": 24.047627508508832,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M10",
+      "x": 71.34954466284692,
+      "y": 18.94771945659934,
+      "name": "永陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M11",
+      "x": 62.19352014268915,
+      "y": 22.185340171969145,
+      "name": "景陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M12",
+      "x": 50.49046133435702,
+      "y": 16.760624150953042,
+      "name": "长陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M13",
+      "x": 37.59159967607279,
+      "y": 19.034878757913635,
+      "name": "献陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M14",
+      "x": 25.94136655939228,
+      "y": 20.90133578143358,
+      "name": "庆陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M15",
+      "x": 20.4181477413367,
+      "y": 28.0235468393367,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M16",
+      "x": 30.119950433428567,
+      "y": 35.66524850218501,
+      "name": "裕陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M17",
+      "x": 23.150866406318276,
+      "y": 43.8036489588636,
+      "name": "茂陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M18",
+      "x": 13.182426304788956,
+      "y": 44.00273194950361,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M19",
+      "x": 6.662302600780143,
+      "y": 48.52086498039827,
+      "name": "泰陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M20",
+      "x": 13.121700041437862,
+      "y": 55.28268199698749,
+      "name": "康陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M21",
+      "x": 19.27925098492532,
+      "y": 68.41356693077216,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "M22",
+      "x": 23.700752398507777,
+      "y": 57.19814070444752,
+      "name": "定陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M23",
+      "x": 33.757076429364275,
+      "y": 59.67715979418728,
+      "name": "昭陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M24",
+      "x": 29.43456759805772,
+      "y": 68.59969732784893,
+      "name": "思陵",
+      "type": "tomb",
+      "scale": 1.2
+    },
+    {
+      "id": "M25",
+      "x": 37.726947481641,
+      "y": 73.5114388522229,
+      "name": "行路",
+      "type": "main",
+      "scale": 1.2
+    },
+    {
+      "id": "S01",
+      "x": 49.79745603689463,
+      "y": 66.78771094265598,
+      "name": "神道 1",
+      "type": "shendao",
+      "scale": 1.6
+    },
+    {
+      "id": "S02",
+      "x": 50.10007535407302,
+      "y": 57.48650284491497,
+      "name": "神道 2",
+      "type": "shendao",
+      "scale": 1.6
+    },
+    {
+      "id": "S03",
+      "x": 50.200951744819044,
+      "y": 46.84028169086152,
+      "name": "神道 3",
+      "type": "shendao",
+      "scale": 1.6
+    },
+    {
+      "id": "S04",
+      "x": 50.301818280505394,
+      "y": 38.07708801393324,
+      "name": "神道 4",
+      "type": "shendao",
+      "scale": 1.6
+    },
+    {
+      "id": "S05",
+      "x": 50.5035809170571,
+      "y": 28.986549275705528,
+      "name": "神道 5",
+      "type": "shendao",
+      "scale": 1.6
+    },
+    {
+      "id": "V01",
+      "x": 13.121546961325967,
+      "y": 19.613259668508288,
+      "name": "上口村宴",
+      "type": "village-feast",
+      "scale": 1.2
+    },
+    {
+      "id": "V02",
+      "x": 5.813848304643107,
+      "y": 65.58610315886938,
+      "name": "康陵村宴",
+      "type": "village-feast",
+      "scale": 1.2
+    },
+    {
+      "id": "V03",
+      "x": 18.481402372969164,
+      "y": 79.33837275577585,
+      "name": "悼陵监村宴",
+      "type": "village-feast",
+      "scale": 1.2
+    },
+    {
+      "id": "V04",
+      "x": 89.01273779286558,
+      "y": 69.57327132281432,
+      "name": "仙人洞村宴",
+      "type": "village-feast",
+      "scale": 1.2
+    }
+  ],
+  "edges": [
+    {
+      "from": "M01",
+      "to": "M02",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M02",
+      "to": "M03",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M03",
+      "to": "M04",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M04",
+      "to": "M05",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M05",
+      "to": "M06",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M06",
+      "to": "M07",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M07",
+      "to": "M08",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M08",
+      "to": "M09",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M09",
+      "to": "M10",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M10",
+      "to": "M11",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M11",
+      "to": "M12",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M12",
+      "to": "M13",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M13",
+      "to": "M14",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M14",
+      "to": "M15",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M15",
+      "to": "M16",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M16",
+      "to": "M17",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M17",
+      "to": "M18",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M18",
+      "to": "M19",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M19",
+      "to": "M20",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M20",
+      "to": "M21",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M21",
+      "to": "M22",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M22",
+      "to": "M23",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M23",
+      "to": "M24",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M24",
+      "to": "M25",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M25",
+      "to": "M01",
+      "direction": "forward",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M01",
+      "to": "S01",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "S01",
+      "to": "S02",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "S02",
+      "to": "S03",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "S03",
+      "to": "S04",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "S04",
+      "to": "S05",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "S05",
+      "to": "M12",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M15",
+      "to": "V01",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M21",
+      "to": "V03",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M04",
+      "to": "V04",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    },
+    {
+      "from": "M20",
+      "to": "V02",
+      "direction": "bidirectional",
+      "width": 13,
+      "waypoints": []
+    }
+  ],
+  "pawns": [
+    {
+      "player": 0,
+      "characterId": "blue",
+      "x": 49.033149171270715,
+      "y": 81.03130755064457
+    }
+  ]
+}

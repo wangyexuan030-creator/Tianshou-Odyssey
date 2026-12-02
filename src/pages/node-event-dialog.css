@@ -1,0 +1,64 @@
+.node-event-dialog{width:min(540px,88vw);max-height:85dvh;box-sizing:border-box;padding:35px;border:3px solid #bc924f;border-radius:18px;background:#f5dfba url('/assets/images/maps/底图.webp') center/100% 100%;color:#624024;text-align:center;font-family:'STKaiti','KaiTi',serif}.node-event-dialog::backdrop{background:#25180e88}.node-event-dialog h2{margin:0 0 25px;padding:15px 5px;color:#fff0cf;background:url('/assets/images/maps/掷骰前进底图.webp') center/104% 200% no-repeat;font-size:28px}.node-event-content{min-height:60px;font-size:20px;line-height:1.7}.node-event-effects{color:#973d28}.node-event-dialog button{font:inherit;font-size:20px;padding:12px 20px;border:0;background:url('/assets/images/maps/文字底图.webp') center/128% 155% no-repeat;color:#674023;cursor:pointer}.node-event-dialog>div{display:flex;justify-content:center;gap:14px}.node-event-error{color:#a03221;font-size:14px}
+.node-event-dialog>svg{display:none}.node-event-dialog.is-uphill{position:fixed;inset:0;margin:auto;width:min(760px,90vw,160dvh);height:auto;aspect-ratio:2/1;max-height:85dvh;padding:0;border:0;border-radius:22px;background:transparent;overflow:hidden;container-type:inline-size;box-shadow:none}.node-event-dialog.is-uphill .uphill-paper{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.node-event-dialog.is-uphill .uphill-path{display:block;position:absolute;left:5%;top:31%;width:40%;height:43%;mix-blend-mode:multiply;pointer-events:none}.node-event-dialog.is-uphill .uphill-shoe{display:block;position:absolute;left:48%;top:44%;width:10%;height:21%;mix-blend-mode:multiply;pointer-events:none}.node-event-dialog.is-uphill h2{position:absolute;left:43%;top:18%;width:47%;margin:0;padding:0;background:none;color:#502d15;font-size:6cqw;font-weight:700;letter-spacing:.08em}.node-event-dialog.is-uphill .node-event-content{display:none}.node-event-dialog.is-uphill .node-event-effects{position:absolute;left:59%;top:43%;width:30%;height:23%;display:grid;place-items:center;margin:0;color:#fff0cf;background:url('/assets/images/maps/掷骰前进底图.webp') center/110% 200% no-repeat;font-size:4.4cqw}.node-event-dialog.is-uphill>div{position:absolute;left:53%;top:76%;width:35%;height:15%;display:flex}.node-event-dialog.is-uphill button{font-size:2.7cqw;padding:0 20px;white-space:nowrap}.node-event-dialog.is-uphill .node-event-error{position:absolute;bottom:1%;left:10%;width:80%;font-size:12px}
+.node-event-dialog.is-tomb{width:min(780px,92vw);padding:55px 55px 45px;border:0;background:transparent url('/assets/images/key point/1.webp') center/100% 100% no-repeat;box-shadow:none}.node-event-dialog.is-tomb h2{background:url('/assets/images/key point/2.webp') center/100% 170% no-repeat;padding:22px;color:#ffefcc}.node-event-dialog.is-tomb .node-event-content{font-size:26px;min-height:120px;display:grid;place-items:center}.node-event-dialog.is-tomb>div{flex-direction:column;align-items:center;gap:12px}.node-event-dialog.is-tomb button{width:80%;min-height:50px}.node-event-dialog.is-tomb [data-event-complete]{background:url('/assets/images/maps/掷骰前进底图.webp') center/104% 200% no-repeat;color:#ffedc5}.minigame-placeholder{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:url('/assets/images/maps/底图.webp') center/100% 100%;color:#683f21;font-family:KaiTi,serif}.minigame-placeholder button{font:inherit;font-size:22px;padding:15px 35px;background:#f4dfb5;border:1px solid #b88c48;cursor:pointer}
+/* Tomb event: one proportional canvas, never an internal scrolling sheet. */
+.node-event-dialog .tomb-art,.node-event-dialog .tomb-heading,.node-event-dialog .tomb-arrival,.node-event-dialog .tomb-picture,.node-event-dialog .tomb-close,.node-event-dialog button>svg{display:none}
+.node-event-dialog.is-tomb{position:fixed;inset:0;margin:auto;width:min(920px,76vw,126dvh);height:auto;aspect-ratio:1.45;max-height:90dvh;max-width:94vw;padding:0;border:0;border-radius:0;background:none;overflow:hidden;container-type:inline-size;color:#20180e;box-shadow:none}
+.node-event-dialog.is-tomb .tomb-art{display:block;position:absolute;inset:4% 0 0;pointer-events:none}
+.node-event-dialog.is-tomb svg{width:100%;height:100%;overflow:hidden}
+.node-event-dialog.is-tomb .tomb-heading{display:block;position:absolute;left:23%;top:0;width:54%;height:18%;pointer-events:none}
+.node-event-dialog.is-tomb h2{position:absolute;left:31%;top:3.5%;width:38%;height:10%;display:grid;place-items:center;margin:0;padding:0;background:none;font-size:5.1cqw;font-weight:400;letter-spacing:.12em;color:#fff0c5}
+.node-event-dialog.is-tomb .tomb-close{display:block;position:absolute;right:1.2%;top:7%;width:8%;height:12%;min-height:0;padding:0;background:none;z-index:2}
+.node-event-dialog.is-tomb .tomb-arrival{display:flex;position:absolute;left:9%;top:21%;width:82%;height:12%;align-items:center;justify-content:center;white-space:nowrap;font-size:4.3cqw;font-weight:bold}
+.tomb-arrival span{position:relative;display:grid;place-items:center;height:100%}.tomb-arrival svg{position:absolute;inset:0}.tomb-arrival b{position:relative;font-weight:inherit}.tomb-number{width:11%;margin-left:2%;color:#ffefcb}.tomb-name{width:21%;margin-left:-.6%}
+.node-event-dialog.is-tomb .tomb-picture{display:block;position:absolute;left:6%;top:35%;width:43%;height:32%}
+.node-event-dialog.is-tomb .tomb-picture svg{object-fit:contain}
+.node-event-dialog.is-tomb .node-event-content{position:absolute;left:52%;top:35%;width:41%;height:32%;margin:0;min-height:0;display:flex;align-items:center;text-align:left;font-size:2.9cqw;line-height:1.4;font-weight:600}
+.node-event-dialog.is-tomb .node-event-effects{display:none}
+.node-event-dialog.is-tomb>div{position:absolute;left:23%;top:69%;width:54%;height:23%;display:flex;flex-direction:column;gap:10%;align-items:stretch}
+.node-event-dialog.is-tomb>div button{position:relative;flex:1;width:100%;height:45%;min-height:0;padding:0 3% 0 13%;background:none;font-size:2.9cqw;white-space:nowrap;color:#fff0cc}
+.node-event-dialog.is-tomb>div button>svg{display:block;position:absolute;inset:0;pointer-events:none}.node-event-dialog.is-tomb>div button>span{position:relative}.node-event-dialog.is-tomb [data-event-skip]{color:#21180d}
+.node-event-dialog.is-tomb .node-event-error{position:absolute;bottom:3%;left:10%;width:80%;margin:0;font-size:1.8cqw}
+.node-event-dialog.is-tomb button:hover{filter:brightness(1.08)}.node-event-dialog.is-tomb button:focus-visible{outline:2px solid #8c471d;outline-offset:1px}
+.node-event-dialog.is-tomb{width:min(920px,56vw,126dvh)}
+.node-event-dialog.is-tomb svg,.node-event-dialog.is-tomb .tomb-close>svg{display:block}
+
+@media(max-width:1000px){.node-event-dialog.is-tomb{width:min(76vw,126dvh)}}
+.node-event-dialog.is-tomb>svg{display:none}
+
+.node-event-dialog.is-tomb .tomb-name{margin-left:2%;width:24%}
+/* Anchored uphill speech bubble; the map stays fully visible. */
+.node-event-dialog .uphill-paper,.node-event-dialog .uphill-stamina{display:none}
+.node-event-dialog.is-uphill{inset:auto;margin:0;width:min(440px,44vw,76dvh);aspect-ratio:1.95;max-height:none;border-radius:0;overflow:visible;filter:drop-shadow(0 5px 5px #93601e55)}
+.node-event-dialog.is-uphill::backdrop{background:transparent}
+.node-event-dialog.is-uphill::before{content:'';position:absolute;left:calc(var(--tail-x,50%) - 19px);bottom:-20px;width:38px;height:32px;background:#d59a3f;clip-path:polygon(0 0,100% 0,50% 100%)}
+.node-event-dialog.is-uphill::after{content:'';position:absolute;left:calc(var(--tail-x,50%) - 15px);bottom:-16px;width:30px;height:28px;background:#ffe7b4;clip-path:polygon(0 0,100% 0,50% 100%)}
+.node-event-dialog.is-uphill .uphill-paper{inset:0;display:block}.node-event-dialog.is-uphill .uphill-paper svg{display:block;width:100%;height:100%}
+.node-event-dialog.is-uphill .uphill-path{left:4%;top:24%;width:41%;height:61%;mix-blend-mode:multiply}
+.node-event-dialog.is-uphill h2{left:43%;top:15%;width:49%;height:22%;display:grid;place-items:center;color:#fff1cf;font-size:6.3cqw;letter-spacing:.05em;background:url('/assets/images/key point/2.webp') center/140% 240% no-repeat}
+.node-event-dialog.is-uphill .node-event-content{display:block;position:absolute;left:44%;top:39%;width:49%;min-height:0;margin:0;font-size:3.9cqw;line-height:1.3;white-space:nowrap}
+.node-event-dialog.is-uphill .uphill-stamina{display:block;position:absolute;left:46%;top:54%;width:9%;height:21%;object-fit:contain}
+.node-event-dialog.is-uphill .node-event-effects{left:56%;top:53%;width:33%;height:23%;background:none;color:#b72d18;font-size:6cqw;font-weight:bold}
+.node-event-dialog.is-uphill>div{left:52%;top:79%;width:33%;height:13%}.node-event-dialog.is-uphill>div button{padding:0;background:none;font-size:3.1cqw;color:#7f4926;text-decoration:underline;text-underline-offset:3px}
+.board-node.is-uphill-landing{filter:drop-shadow(0 0 5px #ffdf36) drop-shadow(0 0 9px #ffb300)}
+.node-event-dialog.is-uphill .uphill-path{mask-image:radial-gradient(ellipse at center,#000 48%,transparent 74%)}
+/* Map-scoped event windows never make the board header/sidebar/footer inert. */
+.board-worlds{position:relative;overflow:hidden}
+.map-dialog-layer{position:absolute;inset:0;z-index:15;container-type:size;background:#38251455;overflow:hidden}
+.map-dialog-layer[hidden]{display:none}.map-dialog-layer.is-bubble{background:transparent;pointer-events:none}
+.map-dialog-layer>dialog{position:absolute;inset:0;margin:auto;max-width:96%;max-height:96%;pointer-events:auto;box-sizing:border-box}
+.map-dialog-layer>.node-event-dialog.is-tomb{position:absolute;width:min(780px,94cqw,126cqh);max-height:92%;max-width:96%}
+.map-dialog-layer>.node-event-dialog.is-uphill{position:absolute;inset:auto;width:min(320px,68cqw,105cqh);max-height:none;margin:0}
+.map-dialog-layer>.dice-dialog{position:absolute;width:min(600px,92cqw,105cqh);max-height:94%;margin:auto}
+.board-pawn.is-shuttle-travel{transition:left .65s ease-in-out,top .65s ease-in-out}
+.node-event-dialog .shuttle-ui{display:none}
+.map-dialog-layer>.node-event-dialog.is-shuttle{width:min(980px,96cqw,149cqh);aspect-ratio:1.6;height:auto;max-height:96%;padding:0;border:0;border-radius:0;background:none;overflow:hidden;container-type:inline-size}
+.node-event-dialog.is-shuttle>*{display:none!important}.node-event-dialog.is-shuttle>.shuttle-ui{display:block!important;position:absolute;inset:0;color:#32200f}
+.shuttle-ui svg{width:100%;height:100%;display:block}.shuttle-paper{position:absolute;inset:3% 0 0;pointer-events:none}
+.shuttle-ui h3{position:absolute;left:28%;top:0;width:44%;height:17%;margin:0;display:grid;place-items:center;font-size:5.5cqw;font-weight:400;color:#fff0c8;letter-spacing:.12em}.shuttle-ui h3 svg{position:absolute;inset:0}.shuttle-ui h3 span{position:relative}
+.node-event-dialog.is-shuttle .shuttle-close{position:absolute;right:2%;top:3%;width:7%;height:11%;padding:0;background:none;font-size:6cqw;color:#fff0c5;display:grid;place-items:center;z-index:2}.shuttle-close svg{display:block!important;position:absolute;inset:0}.shuttle-close span{position:relative;line-height:1}
+.shuttle-bus{position:absolute;left:6%;top:13%;width:27%;height:23%;object-fit:contain}
+.shuttle-speech{position:absolute;left:32%;top:18%;width:61%;height:12%;margin:0;display:grid;place-items:center;font-size:2.4cqw;font-weight:bold;white-space:nowrap}.shuttle-speech svg{position:absolute;inset:0}.shuttle-speech span{position:relative}
+.shuttle-cards{position:absolute;left:5%;top:36%;width:90%;height:53%;display:flex;gap:1.5%}.shuttle-cards article{position:relative;flex:1;min-width:0}.shuttle-card-bg{position:absolute;inset:0;pointer-events:none}.shuttle-cards h4{position:absolute;top:1%;left:20%;width:60%;height:11%;margin:0;font-size:3cqw;color:#fff0ca;font-weight:400;display:grid;place-items:center}.shuttle-cards article>img{position:absolute;top:16%;left:6%;width:88%;height:44%;object-fit:contain}.shuttle-cards p{position:absolute;left:9%;top:61%;width:82%;margin:0;font-size:1.8cqw;line-height:1.4;color:#30200e}
+.node-event-dialog.is-shuttle [data-travel]{position:absolute;left:13%;bottom:5%;width:74%;height:15%;padding:0 0 0 12%;font-size:2.3cqw;background:none;white-space:nowrap}.node-event-dialog.is-shuttle [data-travel] svg{display:block;position:absolute;inset:0}.node-event-dialog.is-shuttle [data-travel] span{position:relative}.shuttle-ui button:hover{filter:brightness(1.1)}
+.shuttle-cards h4{top:6%}.shuttle-tomb-art{position:absolute;top:20%;left:6%;width:88%;height:41%}.shuttle-tomb-art svg{display:block}

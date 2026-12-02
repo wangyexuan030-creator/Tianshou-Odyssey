@@ -1,0 +1,21 @@
+:root {
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #fff;
+  -webkit-text-size-adjust: 100%;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-wrap: anywhere;
+}
+
+img, video, canvas { display: block; max-width: 100%; }
+img, video { height: auto; }
+button, input, select, textarea { font: inherit; }

@@ -1,0 +1,39 @@
+.character-screen { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; background: #251b12; color: #382315; font-family: 'STKaiti', 'KaiTi', 'Microsoft YaHei', serif; }
+.selection-stage { position: relative; width: min(100%, calc(100dvh * 1671 / 941)); aspect-ratio: 1671 / 941; container-type: inline-size; overflow: hidden; background: url('/assets/images/character-select/ChatGPT 图像 2026年11月27日 11_57_35.webp') center / 100% 100% no-repeat; }
+.selection-paper { position: absolute; inset: 15% 5% 22%; overflow: hidden; }
+.selection-paper img { position: absolute; max-width: none; width: 140%; height: 115%; left: -20%; top: -8%; }
+.selection-banner { position: absolute; margin: 0; display: grid; place-items: center; height: 11%; font-size: 2.3cqw; font-weight: 700; color: #fff0bd; text-shadow: 0 2px 2px #5a100b; }
+.selection-banner img { position: absolute; width: 100%; height: 150%; max-width: none; }
+.selection-banner span { position: relative; letter-spacing: .1em; }
+.player-title { top: 23%; left: 10%; width: 20%; }
+.role-title { top: 13.7%; left: 51%; width: 22%; }
+.player-options { position: absolute; top: 37.5%; left: 10%; width: 20%; height: 26%; display: grid; grid-template-rows: 1fr 1fr; gap: 10%; }
+.player-option { display: flex; align-items: center; justify-content: center; gap: 12%; position: relative; padding: 0; border: .2cqw solid #c99759; border-radius: 1.4cqw .5cqw; background: #fff1d0; box-shadow: inset 0 0 0 .3cqw #f4dab0, 0 .2cqw .3cqw #855b2830; color: #241c13; font-size: 2.6cqw; cursor: pointer; }
+.player-icon { position: relative; display: block; width: 28%; height: 70%; overflow: hidden; }
+.player-icon img { position: absolute; max-width: none; }
+/* 按图标容器高度等比缩放，避免放大后被容器裁掉头部和脚部。 */
+.player-icon-1 img { height: 260%; width: auto; left: 50%; top: 50%; transform: translate(-49%, -49%); }
+.player-icon-2 img { width: 170%; left: -34%; top: -55%; }
+.selection-divider { position: absolute; left: 33%; top: 24%; height: 47%; width: 2px; background: linear-gradient(#962c25, #d5a35f, #962c25); }
+.selection-divider::before, .selection-divider::after { content: '◆'; color: #962c25; position: absolute; left: 50%; transform: translateX(-50%); font-size: 1.2cqw; }
+.selection-divider::before { top: -1cqw; }
+.selection-divider::after { bottom: -1cqw; }
+.role-options { position: absolute; left: 37.5%; top: 25%; width: 51%; height: 45%; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6% 7%; }
+.role-card { position: relative; overflow: hidden; padding: 0; border: .22cqw solid #c99759; border-radius: 1.2cqw .5cqw; background: url('/assets/images/character-select/ChatGPT 图像 2026年11月27日 11_57_35.webp') center / cover; box-shadow: inset 0 0 0 .25cqw #ffe6b7, 0 .2cqw .4cqw #80501c33; cursor: pointer; }
+.role-portrait { position: absolute; width: 78%; max-width: none; height: auto; left: 11%; top: 0; }
+.role-check { position: absolute; right: 3%; top: 5%; width: 3.2cqw; height: 3.2cqw; border: .2cqw solid #b78545; border-radius: 50%; display: grid; place-items: center; background: #fff0ccbb; font-family: system-ui, sans-serif; font-size: 2.3cqw; line-height: 1; color: #fff1c3; }
+.role-card[aria-pressed='true'], .player-option[aria-pressed='true'] { border-color: #bf3020; box-shadow: 0 0 .45cqw #f94b27, inset 0 0 0 .2cqw #ffe4a0; }
+.role-card[aria-pressed='true'] .role-check { background: #a73123; border-color: #e4b65f; }
+.role-card:hover, .player-option:hover { filter: brightness(1.04); }
+.selection-status { position: absolute; top: 71%; left: 37%; width: 52%; margin: 0; text-align: center; font-size: 1.15cqw; color: #794321; }
+.depart-button { position: absolute; left: 31%; bottom: 7.8%; width: 38%; height: 13%; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
+/* 隐藏原素材最上方独立的横线，保留完整红金牌匾。 */
+.depart-button img { position: absolute; inset: 0; width: 100%; height: 100%; clip-path: inset(10% 0 0); }
+.depart-button span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding-left: .16em; font-size: 4cqw; line-height: 1; letter-spacing: .16em; color: #ffedb6; text-shadow: 0 2px 2px #70140b; }
+.depart-button:hover { filter: brightness(1.12); }
+.depart-button:active { transform: scale(.98); }
+.selection-back { position: absolute; left: 3%; bottom: 4.6%; width: 12%; padding: .4% 0; text-align: center; border: .2cqw solid #b68042; border-radius: .5cqw; background: #fff0cf; color: #572717; text-decoration: none; font-size: 2cqw; box-shadow: 0 .2cqw .3cqw #58371744; }
+.selection-stage button:focus-visible, .selection-back:focus-visible { outline: .25cqw solid #792318; outline-offset: .3cqw; }
+.journey-placeholder { min-height: 100dvh; display: grid; place-content: center; gap: 24px; text-align: center; background: #f6e5c2; color: #693a23; padding: 24px; }
+.journey-placeholder h1, .journey-placeholder p { margin: 0; }
+.journey-placeholder a { color: #932b20; }

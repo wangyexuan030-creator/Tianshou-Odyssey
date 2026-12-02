@@ -1,0 +1,151 @@
+.cards-screen {
+  width: 100%; height: 100dvh; overflow: hidden; position: relative; background: #291d12;
+}
+.cards-stage {
+  position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px;
+  transform: translate(-50%, -50%) scale(var(--cards-scale, 1)); transform-origin: center;
+  overflow: hidden; color: #382414; font-family: 'STKaiti', 'KaiTi', 'Songti SC', serif;
+  background: #f5dfb6 url('/assets/images/maps/底图.webp') center / 100% 100%;
+}
+.cards-stage button { font-family: inherit; cursor: pointer; }
+.cards-stage button:disabled { cursor: not-allowed; }
+.cards-stage button:focus-visible { outline: 3px solid #8e3622; outline-offset: 4px; }
+.cards-landscape { position: absolute; inset: 0; pointer-events: none; opacity: .8; }
+.cards-landscape > svg { width: 100%; height: 100%; }
+.cards-page-header {
+  position: relative; z-index: 1; height: 102px; padding: 8px 24px;
+  display: flex; align-items: flex-start; justify-content: space-between;
+}
+.cards-brand { width: 225px; height: 74px; display: block; }
+.cards-brand svg { width: 100%; height: 100%; }
+.cards-page-title { position: absolute; top: 7px; left: 420px; width: 440px; height: 84px; }
+.cards-page-title > svg { position: absolute; width: 100%; height: 100%; }
+.cards-page-title h1 {
+  position: relative; z-index: 1; margin: 0; height: 100%; display: grid; place-items: center;
+  color: #fff0c7; font-size: 41px; font-weight: 600; letter-spacing: 8px; text-shadow: 0 2px 2px #6c231a;
+}
+.cards-return { padding-top: 5px; }
+.cards-art-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  width: 192px; min-height: 53px; padding: 10px 24px; border: 0; color: #422714;
+  background: none; font-size: 23px; font-weight: 600; isolation: isolate;
+}
+.cards-art-button > svg { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; }
+.cards-art-button > span { position: relative; }
+.cards-art-button .cards-back-icon { width: 23px; height: 22px; margin-right: 7px; flex-shrink: 0; }
+.cards-art-button.is-primary { color: #fff0c7; }
+.cards-art-button:disabled { opacity: .46; }
+.cards-art-button:hover:not(:disabled) { filter: brightness(1.07) drop-shadow(0 2px 3px #8f5a2344); }
+.cards-content { position: relative; z-index: 1; }
+.cards-sheet-art { display: block; width: 100%; height: 100%; pointer-events: none; }
+.painted-card {
+  display: block; position: relative; width: 194px; aspect-ratio: 2 / 3; flex-shrink: 0;
+  padding: 0; border: 0; background: #e9cd95; color: #fff0c2; border-radius: 12px;
+  cursor: pointer; font-family: 'STKaiti', 'KaiTi', serif; overflow: visible;
+  filter: drop-shadow(0 3px 3px #68361155); transition: transform .15s, filter .15s;
+}
+.painted-card-picture { position: absolute; top: 21%; left: 7%; width: 86%; height: 73%; overflow: hidden; }
+.painted-card-frame { position: absolute; inset: 0; pointer-events: none; }
+.painted-card-title {
+  position: absolute; top: 5%; left: 6%; width: 88%; height: 9%; display: flex; align-items: center;
+  justify-content: center; font-size: 20px; font-weight: 700; white-space: nowrap;
+  text-shadow: 0 1px 2px #65200c;
+}
+.painted-card-type {
+  position: absolute; top: 15%; left: 9%; width: 82%; height: 6%; display: flex;
+  justify-content: center; align-items: center; gap: 4px; color: #5e3920; font-size: 14px;
+}
+.painted-card-type > svg { width: 18px; height: 18px; }
+.painted-card:hover:not(:disabled) { transform: translateY(-4px); }
+.painted-card.is-selected { outline: 3px solid #ffe475; outline-offset: 3px; filter: drop-shadow(0 0 9px #edb22b); }
+.painted-card.is-locked { filter: grayscale(1) sepia(.35) contrast(.82); }
+.painted-card.is-locked .painted-card-title { color: #30291f; text-shadow: none; }
+.painted-card-lock {
+  position: absolute; width: 30px; height: 34px; bottom: 8%; left: calc(50% - 15px);
+  filter: drop-shadow(0 1px 1px #fffae5);
+}
+.painted-card.is-compact { width: 116px; height: 174px; border-radius: 7px; }
+.is-compact .painted-card-title { font-size: 12px; top: 5%; }
+.is-compact .painted-card-type { font-size: 9px; gap: 2px; }
+.is-compact .painted-card-type > svg { width: 11px; height: 11px; }
+.is-compact .painted-card-lock { width: 22px; height: 25px; left: calc(50% - 11px); }
+.is-catalog .cards-content { display: flex; gap: 24px; padding: 5px 35px 0 22px; height: 574px; }
+.catalog-sidebar { width: 192px; flex-shrink: 0; padding-top: 20px; }
+.catalog-tab {
+  position: relative; width: 194px; height: 73px; margin-bottom: 12px; padding: 0 10px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  border: 0; background: transparent; color: #51341e; font-size: 23px; font-weight: 600;
+}
+.catalog-tab > svg:first-child { position: absolute; inset: 0; z-index: -1; }
+.catalog-tab > svg:nth-child(2) { width: 32px; height: 32px; }
+.catalog-tab.is-current { color: #fff0c9; }
+.catalog-sidebar > .cards-art-button { margin-bottom: 26px; }
+.catalog-progress {
+  margin: 10px 12px; padding: 14px 8px 20px; text-align: center; background: #fff0d3cc;
+  border: 4px double #bd914b; border-radius: 5px; box-shadow: inset 0 0 16px #b9791933;
+}
+.catalog-progress h2 { margin: 0; font-size: 27px; font-weight: 600; }
+.catalog-progress p { margin: 6px 0 10px; font-size: 31px; color: #932c21; }
+.catalog-progress-track { position: relative; width: 140px; height: 19px; margin: auto; overflow: hidden; border-radius: 10px; background: #d7ba87; }
+.catalog-progress-track > span { position: absolute; inset: 3px auto 3px 0; border-radius: inherit; background: linear-gradient(#cb6541, #8b2e23); }
+.catalog-progress-track > svg { position: absolute; inset: 0; }
+.catalog-hint { padding: 5px 16px; font-size: 17px; line-height: 1.7; }
+.catalog-grid {
+  flex: 1; min-width: 0; padding: 8px 18px 12px; display: grid;
+  grid-template-columns: repeat(7, 116px); grid-auto-rows: 174px;
+  align-content: start; justify-content: space-between; gap: 12px 10px;
+  border-left: 3px double #bf995c; background: linear-gradient(90deg, #fff4d863, #fff3d127);
+  overflow-y: auto;
+}
+.hand-summary { display: flex; justify-content: space-between; padding: 0 160px; height: 46px; font-size: 22px; font-weight: 600; }
+.hand-summary p { margin: 0; padding: 3px 24px; background: #fff0d5d9; border: 2px solid #b98c4d; border-radius: 8px; }
+.hand-summary p:first-child { color: #912d22; }
+.hand-rack {
+  position: relative; display: flex; gap: 28px; justify-content: flex-start; align-items: center;
+  height: 330px; margin: 10px 64px 14px; padding: 16px 30px; overflow-x: auto;
+  border: 9px ridge #ac733c; border-radius: 16px; background: linear-gradient(#fff4d9b8, #eac58c94);
+  box-shadow: 0 3px 7px #68432044, inset 0 0 0 4px #f8e6bc;
+}
+.hand-rack .painted-card, .hand-empty-slot { width: 192px; height: 288px; flex-shrink: 0; }
+.hand-empty-slot { position: relative; }
+.hand-empty-slot > svg { position: absolute; inset: 0; }
+.hand-empty-slot > span { position: absolute; inset: 0; display: grid; place-items: center; color: #8d6c44; font-size: 28px; letter-spacing: 5px; }
+.hand-detail {
+  position: relative; display: flex; align-items: center; gap: 24px; margin: 0 84px;
+  height: 127px; padding: 12px 25px; border: 3px double #b18444; border-radius: 16px;
+  background: #fff2d6e8; overflow: hidden;
+}
+.hand-detail > svg { position: absolute; top: 0; right: 0; width: 330px; height: 100%; opacity: .45; }
+.hand-detail-picture { position: relative; width: 98px; height: 98px; flex-shrink: 0; border: 3px double #bd8f48; border-radius: 50%; overflow: hidden; background: #edd4a7; }
+.hand-detail-copy { position: relative; flex: 1; min-width: 0; }
+.hand-detail-copy h2 { display: inline; margin: 0 18px 0 0; color: #952d23; font-size: 26px; }
+.hand-kind { display: inline; font-size: 17px; color: #81613c; }
+.hand-detail-copy > p:last-child { margin: 6px 0 0; font-size: 21px; line-height: 1.45; }
+.hand-card-status { position: relative; flex-shrink: 0; max-width: 185px; padding: 6px 12px; color: #49622c; background: #e9edc8; border: 2px solid #82975d; border-radius: 7px; font-size: 19px; text-align: center; }
+.hand-card-status.is-unavailable { color: #946240; border-color: #b89a6f; background: #f0dfc2; font-size: 17px; }
+.hand-actions { display: flex; justify-content: center; gap: 22px; margin-top: 15px; }
+.hand-actions .cards-art-button { min-height: 54px; }
+.hand-no-cards { position: relative; margin: auto; font-size: 22px; }
+.cards-feedback { position: absolute; bottom: 3px; left: 220px; right: 220px; text-align: center; margin: 0; color: #8f3323; font-size: 17px; line-height: 23px; }
+.cards-detail-dialog {
+  width: min(660px, 92vw); max-height: 86dvh; overflow: auto; padding: 26px;
+  border: 5px double #bc8e49; border-radius: 15px; color: #4a2d18;
+  background: #f8e7c4 url('/assets/images/maps/底图.webp') center / cover;
+  font-family: 'STKaiti', 'KaiTi', serif; font-size: 21px; text-align: center;
+}
+.cards-detail-dialog::backdrop { background: #281b10aa; }
+.cards-detail-dialog > .painted-card { width: 155px; margin: 0 auto 15px; }
+.cards-detail-dialog h2 { color: #932d21; font-size: 28px; margin: 10px 0; }
+.cards-detail-dialog p { line-height: 1.6; margin: 9px 0; }
+.cards-detail-kind, .cards-detail-status { color: #86653e; font-size: 18px; }
+.cards-target-options { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.cards-target-options .cards-art-button { width: auto; min-width: 190px; max-width: 100%; font-size: 20px; }
+.travel-cards .painted-card { width: 130px; margin: 8px auto 14px; padding: 0; border: 0; background: #e9cd95; }
+.travel-cards .painted-card-title { font-size: 14px; }
+.travel-cards .painted-card-type { font-size: 10px; }
+.travel-cards .painted-card-type > svg { width: 12px; height: 12px; }
+.travel-cards .painted-card:disabled { opacity: 1; }
+.travel-cards .card-choice-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.travel-cards .card-choice-grid .painted-card { margin: 5px; }
+.travel-cards .card-back-choice { position: relative; display: block; width: 130px; height: 195px; padding: 0; border: 0; background: transparent; }
+.travel-cards .card-back-choice > span { position: absolute; bottom: 15%; left: 10%; right: 10%; color: #fff1ca; text-shadow: 0 1px 3px #521b0c; }

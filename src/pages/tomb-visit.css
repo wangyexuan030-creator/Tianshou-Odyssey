@@ -1,0 +1,40 @@
+.tomb-stage .travel-content { display: flex; height: calc(100% - 102px); min-height: 0; padding: 5px 25px 24px 15px; gap: 18px; overflow: hidden; }
+.tomb-navigation { width: 168px; flex-shrink: 0; padding: 8px 0; border-radius: 12px; background: linear-gradient(90deg, #86532b99, #d6ad6a66); overflow-y: auto; }
+.tomb-navigation h2 { margin: 0 0 8px; padding: 5px; font-size: 24px; text-align: center; color: #fff0c8; background: #93502e; }
+.tomb-navigation .cards-art-button { width: 166px; min-height: 43px; padding: 5px 12px; margin-bottom: 5px; font-size: 24px; }
+.tomb-paper { flex: 1; min-width: 0; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 23px; padding: 20px; overflow: hidden; }
+.tomb-left { display: flex; flex-direction: column; min-width: 0; min-height: 0; gap: 16px; }
+.tomb-landscape { flex: 0 0 auto; height: auto; aspect-ratio: 4 / 3; background: #f0dfc1; border: 3px double #c49a63; border-radius: 8px; overflow: hidden; }
+.tomb-art { display: block; overflow: hidden; }
+.tomb-landscape > svg { width: 100%; height: 100%; }
+.tomb-right { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.tomb-identity { height: 108px; padding: 10px 0; flex-shrink: 0; }
+.tomb-identity > svg { width: 100px; height: 100px; float: left; margin-right: 17px; background: #f5dfb6; border: 3px double #c49a63; border-radius: 9px; }
+.tomb-identity h2 { font-size: 26px; margin: 8px 0; }
+.tomb-identity p { font-size: 21px; margin: 6px 0; }
+.tomb-question { flex: 1; min-height: 0; overflow-y: auto; padding: 6px 6px 8px 0; scrollbar-gutter: stable; }
+.tomb-question-kind { margin: 3px 0; color: #9c3d25; font-size: 18px; }
+.tomb-question > h2 { font-size: 23px; line-height: 1.5; margin: 5px 0 12px; }
+.tomb-answer { display: block; width: 100%; margin: 7px 0; padding: 9px 14px; border: 2px solid #c09b61; border-radius: 8px; background: #fff3d9; color: #50351f; text-align: left; font: 20px 'STKaiti', 'KaiTi', serif; cursor: pointer; }
+.tomb-answer.is-selected { border-color: #b77126; outline: 2px solid #efc766; background: #f8dfa7; }
+.tomb-question-tools { margin-top: 10px; }
+.tomb-question-tools .cards-art-button { font-size: 16px; min-height: 39px; width: auto; }
+.tomb-question-tools p { font-size: 17px; margin: 4px 0; color: #966137; }
+.tomb-explore-note { padding: 18px 16px; text-align: center; font-size: 23px; line-height: 1.7; }
+.tomb-collection { display: flex; gap: 14px; align-items: center; flex: 1; min-height: 0; margin-top: 0; padding: 10px; border: 3px double #c49a63; border-radius: 12px; background: #fff2d5; overflow: hidden; }
+.tomb-collection p { flex: 1; min-width: 0; font-size: 21px; line-height: 1.6; margin: 0; }
+.tomb-stamp { position: relative; width: 112px; height: 112px; flex-shrink: 0; opacity: .7; }
+.tomb-stamp.is-claimed { opacity: 1; animation: tomb-stamp-arrive .3s ease-out; }
+.tomb-stamp svg { width: 100%; height: 100%; }
+.tomb-stamp strong { position: absolute; bottom: 13%; left: 20%; width: 60%; text-align: center; font-size: 21px; color: #ad3527; letter-spacing: 4px; }
+.tomb-collection.is-failed { display: block; padding: 22px; }
+.tomb-collection.is-failed h2 { color: #996335; font-size: 23px; margin: 0 0 12px; }
+.tomb-collection.is-failed p { font-size: 21px; }
+.tomb-answer-result { flex-shrink: 0; padding: 8px 10px; margin: 10px 0 4px; border-radius: 5px; background: #efdbb4; font-size: 18px; color: #8d3926; }
+.tomb-story { flex: 1; min-height: 0; overflow-y: auto; margin: 10px 0; padding: 4px 9px 4px 0; scrollbar-gutter: stable; }
+.tomb-story h2 { font-size: 23px; color: #963323; margin: 0 0 8px; }
+.tomb-story p { margin: 0; font-size: 20px; line-height: 1.75; white-space: pre-line; }
+.tomb-actions { display: flex; flex-shrink: 0; gap: 10px; justify-content: center; padding-top: 8px; }
+.tomb-actions .cards-art-button { width: 170px; max-width: 48%; min-width: 0; padding: 10px 12px; font-size: 22px; }
+@keyframes tomb-stamp-arrive { from { transform: scale(1.16) rotate(-8deg); } to { transform: scale(1) rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .tomb-stamp.is-claimed { animation: none; } }

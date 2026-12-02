@@ -1,0 +1,124 @@
+.route-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 45px 22px 18px;
+  background: rgb(41 29 13 / 48%);
+  font-family: 'STKaiti', 'KaiTi', serif;
+  color: #382411;
+}
+.route-overlay[hidden] { display: none; }
+.route-dialog {
+  position: relative;
+  box-sizing: border-box;
+  width: 650px;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 46px 32px 22px;
+  border: 7px double #c2812e;
+  border-radius: 22px 14px 23px 15px;
+  background: radial-gradient(ellipse at center, #fff5d8d9, #f3cb8be6),
+    url('/assets/images/maps/底图.webp') center / cover;
+  box-shadow: 0 0 0 3px #8f4323, 0 0 0 7px #e6b35a, 0 16px 45px #25180799,
+    inset 0 0 30px #ae69175c;
+  outline: none;
+}
+.route-dialog::before, .route-dialog::after {
+  content: '❧';
+  position: absolute;
+  top: 20px;
+  font-size: 32px;
+  color: #bc7c31;
+}
+.route-dialog::before { left: 18px; }
+.route-dialog::after { right: 18px; transform: scaleX(-1); }
+.route-dialog-heading {
+  position: absolute;
+  top: -34px;
+  left: 20%;
+  width: 60%;
+  box-sizing: border-box;
+  padding: 9px 15px;
+  text-align: center;
+  border: 5px double #f4c96e;
+  border-radius: 32px 22px;
+  color: #fff3d3;
+  background: linear-gradient(#bc432b, #9d241d 75%, #b83524);
+  box-shadow: 0 0 0 2px #85401f, 0 5px 8px #55320c55, inset 0 0 12px #f7bd4c66;
+}
+.route-dialog-heading h2 { margin: 0; font-size: 32px; letter-spacing: .15em; }
+.route-arrival { margin: 0 0 8px; text-align: center; font-size: 21px; font-weight: bold; }
+.route-arrival strong {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 2px solid #d5a855;
+  border-radius: 5px;
+  color: #fff0c1;
+  background: #9c3425;
+  font-size: 18px;
+}
+.route-note { margin: 0 0 17px; text-align: center; font-size: 19px; }
+.route-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.route-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 12px;
+  border: 4px double #c7a46d;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #fff9e6, #efd6ab);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: inset 0 0 16px #b8803426, 0 3px 4px #764a1622;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.route-option h3 { margin: 0 0 8px; min-height: 29px; text-align: center; font-size: 21px; }
+.route-option-art { display: block; width: 100%; height: 125px; object-fit: cover; border-radius: 6px; }
+.route-art-village { object-position: 0 33%; }
+.route-art-sacred { object-fit: contain; background: #f0dfb8; }
+.route-cost { margin: 12px 0 7px; font-size: 17px; font-weight: bold; }
+.route-option ul { margin: 0; padding-left: 18px; font-size: 17px; line-height: 1.65; }
+.route-option li::marker { color: #af6b24; }
+.route-option small { margin-top: 8px; color: #963b29; font-size: 16px; }
+.route-option.is-selected {
+  border-color: #e8ab26;
+  background: linear-gradient(135deg, #fffde9, #ffe2a6);
+  box-shadow: 0 0 0 2px #fff9b7, 0 0 15px #e5a82f, inset 0 0 12px #e5a82f40;
+}
+.route-option.is-selected::after {
+  content: '✓';
+  position: absolute;
+  right: -9px;
+  top: -11px;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border: 2px solid #ffe6a4;
+  border-radius: 50%;
+  background: #a63b24;
+  color: #fff4bc;
+}
+.route-option:disabled { opacity: .6; cursor: not-allowed; }
+.route-option:hover:not(:disabled) { transform: translateY(-2px); }
+.route-option:focus-visible, .route-actions button:focus-visible { outline: 3px solid #9a3e26; outline-offset: 4px; }
+.route-error { min-height: 18px; margin: 8px 0 4px; color: #9d3021; text-align: center; font-size: 16px; }
+.route-actions { display: flex; justify-content: center; gap: 45px; }
+.route-actions button {
+  width: 195px;
+  padding: 8px 12px;
+  border: 4px double #c88b34;
+  border-radius: 28px 17px;
+  color: #4a2a12;
+  background: linear-gradient(#fff5d5, #ecc888);
+  font: bold 26px 'STKaiti', 'KaiTi', serif;
+  cursor: pointer;
+  box-shadow: 0 3px 5px #7f4b1844;
+}
+.route-actions .route-confirm { color: #fff1c4; background: linear-gradient(#bf4228, #96271c); border-color: #e7b554; }
+.route-actions button:disabled { opacity: .5; cursor: not-allowed; }
